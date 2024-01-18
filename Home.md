@@ -1,10 +1,10 @@
 ## Table of contents
 - **[Summary](https://github.com/Carmoruda/Tetris/wiki/Summary)**
-- **General description**
-    - Version control
-    - Game diagram
-    - Controls
-    - Tetromino definitions
+- **[General description](https://github.com/Carmoruda/Tetris/wiki/General-description)**
+    - [Version control](https://github.com/Carmoruda/Tetris/wiki/General-description#version-control)
+    - [Game diagram](https://github.com/Carmoruda/Tetris/wiki/General-description#game-diagram)
+    - [Controls](https://github.com/Carmoruda/Tetris/wiki/General-description#controls)
+    - [Tetromino definitions](https://github.com/Carmoruda/Tetris/wiki/General-description#tetromino-definitions)
 - **Development and design**
     - Startup screen
     - Game screen
