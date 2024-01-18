@@ -27,3 +27,21 @@ The controls to carry out movement and rotations are very easy and intuitive:
 - **C**: Move tetromino one square to the right.
 - **L**: Rotate tetromino one square to the left (clockwise).
 - **J**: Rotate tetromino to the right (counterclockwise).
+
+## Tetromino definitions
+
+Each tetromino is declared as a set of data that specifies its characteristics and behaviors. The description of the general declaration pattern and some specific details are described below:
+
+1. **General structure of the declaration**:
+    - **Size and Shape**: Each tetromino statement begins with the declaration of its size ( DB rows, columns) followed by the hexadecimal values representing the color of each square.
+    - **Rotation Pointers**: Then, two pointers are specified ( DW left, right) pointing to the corresponding tetrominoes for the left and right rotations of the tetromino.
+    - **Position Settings for Rotation**: Lastly, additional position settings for rotations are added due to the fact that the rotation is done based on the upper left corner.
+2. **Specific examples**:
+    -  **O Block (Yellow)**: this tetromino has the same shape in all of its rotations. It is defined with 2x2 dimensions and a hexadecimal value of $30 for each square.
+    - **I Block (Cyan)**: It has two shapes (vertical and horizontal) that are equal to each other. It's defined with dimensions of 4x1 and 1x4, using the hexadecimal value $28.
+    - **Z Block (Red)**: Similar to the I block in terms of rotations, with dimensions of 2x3 and 3x2 and a combination of values $10 and 0.
+    - **S Block (Green)**: Quite similar to the Z block regarding rotations and shape, with dimensions 2x3 and 3x2 and a hexadecimal value of $20 for the color.
+    - **J Block (Dark Blue), L Block (Dark Yellow) and T Block (Purple)**: Each has unique rotations with their own dimensions and hexadecimal values representing their shape.
+3. **Tetromino width calculation**: To calculate the width of the pieces we subtract the second defined tetromino minus the first one. Since we have defined the pieces as non-variable structures (they have the same number of parameters), the result of this subtraction serves as the width (space occupied in memory by each piece) of all of them.
+
+These statements are fundamental to the generation and manipulation of the tetrominoes in the game, as they define how each one appears visually and how it responds to rotation actions. The detailed structure allows each tetromino to behave uniquely, adding complexity and variety to the Tetris game.
