@@ -20,3 +20,10 @@ Before embarking on the design and programming process, we dedicated some time t
 Based on the diagram provided by our professor, we designed and developed our program. Throughout the whole process, the initial diagram undergone some modifications to fit our specific solution better. These changes were made based on the experiences and learnings obtained during the lessons and partial exercises.
 
 ![Diagram of our solution](https://github.com/Carmoruda/Tetris/assets/65446318/52e4e4ef-4a17-4a04-826c-980a836e1774)
+
+## Controls
+The controls to carry out movement and rotations are very easy and intuitive:
+- **Z**: Move tetromino one square to the left.
+- **C**: Move tetromino one square to the right.
+- **L**: Rotate tetromino one square to the left (clockwise).
+- **J**: Rotate tetromino to the right (counterclockwise).
