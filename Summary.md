@@ -1,0 +1,5 @@
+The Tetris is a world-renowned puzzle game known for its addictive gameplay and strategic challenge. Throughout the game, players must arrange a series of pieces (tetrominoes) composed of 4 tiles that fall into a container.
+
+The aim is to arrange the tetrominoes in horizontal lines, which are then removed from the board, freeing up more space for new pieces. As the game progresses, the pieces fall faster, increasing the difficulty.
+
+The goal of the project was to create a version of the Tetris for the ZX Spectrum using the Z80 assembler. To accomplish this, it was required to incorporate several key concepts of low-level programming, including memory management, flow control, and graphics and input manipulation. This wiki provides a brief analysis of how the development was carried out, explaining the different decisions and implementations made.
