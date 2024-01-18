@@ -1,0 +1,10 @@
+This project aims to create an application that offers the single game mode.
+
+The program consists of three essential phases: 
+1. **Start screen**: It's the initial screen where players have the option to start a new game of Tetris.
+2. **Game screen**: This is where the main action takes place. Players must stack tetrominoes on a rectangular playing field. The goal is to arrange the pieces in such a way that they form horizontal lines. The game ends when no more tetrominoes can be placed on top of the board, in other words, when the available space is filled.
+3. **End screen**: This screen appears when the game is over. It gives users the option to return to the initial screen to start a new game or to end the program execution.
+
+The playing field of Tetris is designed as a grid measuring 21 squares in height by 18 squares in width. Additionally, just to the right side of this main grid, there is a space dedicated to displaying the next tetromino that will be available to the player. This space allows players to see in advance the next piece they will receive, easing the strategic planning of their moves. 
+
+Finally, we decided to carry out the program entirely in English. This choice not only extends the scope and accessibility of the project to a more global audience, but also provides us with a valuable opportunity to improve our technical English skills, particularly in the area of programming.
