@@ -8,3 +8,9 @@ The program consists of three essential phases:
 The playing field of Tetris is designed as a grid measuring 21 squares in height by 18 squares in width. Additionally, just to the right side of this main grid, there is a space dedicated to displaying the next tetromino that will be available to the player. This space allows players to see in advance the next piece they will receive, easing the strategic planning of their moves. 
 
 Finally, we decided to carry out the program entirely in English. This choice not only extends the scope and accessibility of the project to a more global audience, but also provides us with a valuable opportunity to improve our technical English skills, particularly in the area of programming.
+
+![Tetris screens](https://github.com/Carmoruda/Tetris/assets/65446318/05d21c02-8532-4233-9816-734e66824593)
+
+## Version control
+
+Before embarking on the design and programming process, we dedicated some time to discuss and choose the platform we would use for version control and team collaboration. After considering several options, we opted for Github ([project repository](https://github.com/Carmoruda/Tetris)). This decision was based on the previous experience that some of the team members had with the platform.
