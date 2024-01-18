@@ -14,3 +14,9 @@ Finally, we decided to carry out the program entirely in English. This choice no
 ## Version control
 
 Before embarking on the design and programming process, we dedicated some time to discuss and choose the platform we would use for version control and team collaboration. After considering several options, we opted for Github ([project repository](https://github.com/Carmoruda/Tetris)). This decision was based on the previous experience that some of the team members had with the platform.
+
+## Game diagram
+
+Based on the diagram provided by our professor, we designed and developed our program. Throughout the whole process, the initial diagram undergone some modifications to fit our specific solution better. These changes were made based on the experiences and learnings obtained during the lessons and partial exercises.
+
+![Diagram of our solution](https://github.com/Carmoruda/Tetris/assets/65446318/52e4e4ef-4a17-4a04-826c-980a836e1774)
